@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Skyrmion, hedgehog soliton, linear stability, energy valley, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-27. Introductory text. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25677140](https://doi.org/10.5281/zenodo.25677140). Introductory text. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # A knot made of waves {#sec.knot}
 

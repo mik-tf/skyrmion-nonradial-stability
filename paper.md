@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q51 (primary); 35B35, 35P05, 65G20, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25677140](https://doi.org/10.5281/zenodo.25677140). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -529,7 +529,7 @@ The result extends previous rigorous linear stability work in the corotational $
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/skyrmion-nonradial-stability; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/skyrmion-nonradial-stability (DOI: 10.5281/zenodo.25677140).
 
 Run from the repository root, the standalone C99 verifier (`code/skyrmion_cert.c`, `code/iv.h`, `code/witness_data.h`) builds and audits under POSIX `/bin/sh` via `sh code/replay.sh build_c99` (which resolves the build directory to an absolute path before entering `code/`) using
 ```

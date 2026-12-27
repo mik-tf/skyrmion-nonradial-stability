@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 abstract: "Computer-assisted proof package establishing full nonradial linear (energetic) stability and exact 6-dimensional kernel for the B=1 SU(2) Skyrmion hedgehog at both the conventional physical pion mass m = 0.526 = 263/500 and the massless limit m = 0. Includes standalone zero-libm C99 binary64 directed-rounding interval verification (-O0 and -O2 disassembly/linkage audited for zero FMA/hwsqrt/x87/libm, byte-identical with UBSan and empty stderr) covering the outer dyadic brackets, 400-bit Arb ball-arithmetic verification propagating the nested inner dyadic brackets and cross-checking both endpoint pairs, two unsabotaged C99 positive controls plus a 27-mode reason-specific sabotage suite, SymPy reductions from the 3D Skyrme energy, and 18 kernel-checked Lean 4 pointwise algebraic theorems starting from the sector expressions. The accompanying manuscript and figures are licensed under CC BY 4.0; the software in code/ and lean/ is MIT-licensed."
-version: "1.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25677140"
 date-released: "2026-12-27"
 repository-code: "https://github.com/mik-tf/skyrmion-nonradial-stability"
 license: MIT

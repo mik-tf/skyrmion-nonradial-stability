@@ -2,7 +2,11 @@
 
 Michaël Perreault (ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658))
 
-Version 1.0, 2026-12-27.
+Version 1.0.1, 2026-12-27.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677140.svg)](https://doi.org/10.5281/zenodo.25677140)
+
+Archived at [doi:10.5281/zenodo.25677140](https://doi.org/10.5281/zenodo.25677140).
 
 This repository contains the research paper, plain-language companion introduction, publication figures, independent computer-assisted stability certificates (standalone zero-libm C99 and 400-bit Arb), 27-mode sabotage test suite, symbolic checks, and Lean 4 algebraic formalization establishing full nonradial linear (energetic) stability of the $B = 1$ $SU(2)$ Skyrmion hedgehog at both the conventional rounded physical pion mass calibration $m = 0.526 = 263/500$ (treated as an exact rational parameter) and the massless limit $m = 0$.
 
@@ -49,7 +53,7 @@ The Lean 4.36.0 formalization (`lean/SkyrmionStability.lean`) starts from the ra
 
 ## Cite as
 
-Michaël Perreault, *Full Nonradial Linear Stability of the B=1 Skyrmion Hedgehog at Physical and Zero Pion Mass*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Full Nonradial Linear Stability of the B=1 Skyrmion Hedgehog at Physical and Zero Pion Mass*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
