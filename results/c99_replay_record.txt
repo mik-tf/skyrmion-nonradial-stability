@@ -1,0 +1,40 @@
+AUDIT_REGEX_POSITIVE_CONTROL: PASS
+HOST_PLATFORM: Linux 6.17.0-20-generic x86_64
+GCC_VERSION: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+OBJDUMP_VERSION: GNU objdump (GNU Binutils for Ubuntu) 2.42
+LDD_VERSION: ldd (Ubuntu GLIBC 2.39-0ubuntu8.14) 2.39
+SOURCE_SHA256:
+fa2eb87d4ad4f7bb5204d49e46f2abd4c61e5ac945a14247da270b7cc567cf23  skyrmion_cert.c
+11f20f6443786a2d30bcb5b3c26e062eb73066f158b294085ea552490fb37a17  iv.h
+e9fc8d045589dfebbbd3b6367aa25330e30a412818a38f358fdb93e5cad23dec  witness_data.h
+skyrmion_cert O2: fma=0 hwsqrt=0 x87=0 libm=0
+skyrmion_cert O0: fma=0 hwsqrt=0 x87=0 libm=0
+ARTIFACT_SHA256:
+f98badd0b8d72976f5f48e6e04f089701bcdce5ca8709427b24d75415dd0ed8d  skyrmion_cert_O2
+9832f95bd280d758502d3a326f4e044285f82aee9b069b5c94a3edbcd82a8664  skyrmion_cert_O0
+ca1b2c71844903f98e15250bf10f24a6b310cd30d821cf1d50e34295fda37a18  skyrmion_cert_ubsan
+5a96310dff381fa98594d1d2c706db4eca99747a6cc23846f8d95320dc5cd9a1  dis_O2.txt
+d66854c71089ab995c7e2524e028d234b7ccf18c498748664f82377a4a610d81  dis_O0.txt
+PARITY_OK: -O0 == -O2 == UBSan byte-identical, SHA-256 ae8195e29b0432c2c8ca5fcbd6e6fd0222ce31879148ad84cc4e3f438a6bcb4e
+MXCSR_OK: 0x5f80 (FTZ=0, DAZ=0, RC=2)
+CASE massive CERTIFIED
+  bracket_out   : [2.262067831083951, 2.262067831316783] exits=(G_tail_at_16.021, S_tail_at_16.021)
+  bracket_hex   : [0x1.218b704deb6bbp+1, 0x1.218b704e6b6bbp+1]
+  origin_contr  : <=1.392983e-01 (0x1.1d486574b9e36p-3)  bslices=16  steps=1664  subboxes=191003  T(R_tail)<=2.448395e-10 (0x1.0d342fe286759p-32)
+  K0_margins    : orig_J/r2>=2.474701  core_J/S2>=0.531422  tail_J/S2>=0.552297
+  K0_hex        : orig_J/r2>=0x1.3cc300fe402f7p+1  core_J/S2>=0x1.101698e22e74bp-1  tail_J/S2>=0x1.1ac6b24d42174p-1
+  Kge2_margins  : max_G2/4(1+x)<=0.272903  min_eig(M6)>=3.333029  max_Lcrit_orig_core<=3.441145
+  Kge2_hex      : max_G2/4(1+x)<=0x1.1773ab0bf994p-2  min_eig(M6)>=0x1.aaa0b4a124212p+1  max_Lcrit_orig_core<=0x1.b8776aef93156p+1
+  K1_margins    : pieces=48  orig>=24.926088  core>=3.400012  tail>=118.614364  GLOBAL_MU1>=3.400012
+  K1_hex        : orig>=0x1.8ed141b116f3ep+4  core>=0x1.b3339cebcd4bdp+1  tail>=0x1.da751c091f794p+6  GLOBAL_MU1>=0x1.b3339cebcd4bdp+1
+CASE massless CERTIFIED
+  bracket_out   : [2.007528163108262, 2.007528282317553] exits=(G_tail_at_64.001, S_tail_at_64.001)
+  bracket_hex   : [0x1.00f6aecf2caa2p+1, 0x1.00f6afcf2caa2p+1]
+  origin_contr  : <=1.333648e-01 (0x1.112187bfc67c8p-3)  bslices=32  steps=4256  subboxes=1596174  T(R_tail)<=2.792838e-07 (0x1.2be0ecb1d2e07p-22)
+  K0_margins    : orig_J/r2>=1.715699  core_r2J/S2>=0.029562  tail_r2J/S2>=8.993975
+  K0_hex        : orig_J/r2>=0x1.b7381277e727fp+0  core_r2J/S2>=0x1.e45a3adaadc1dp-6  tail_r2J/S2>=0x1.1fcea6b21b956p+3
+  Kge2_margins  : max_G2/4(1+x)<=0.227568  min_eig(M6)>=1.955909  max_Lcrit_orig_core<=3.312430
+  Kge2_hex      : max_G2/4(1+x)<=0x1.d20eb199315eep-3  min_eig(M6)>=0x1.f4b67fdec17bcp+0  max_Lcrit_orig_core<=0x1.a7fdb1911145bp+1
+  K1_margins    : pieces=64  orig>=5.468599  core>=0.250000  tail>=0.269855  GLOBAL_MU1>=0.250000
+  K1_hex        : orig>=0x1.5dfd8a6d8a8dp+2  core>=0x1.000008bcadcbp-2  tail>=0x1.145519662c42p-2  GLOBAL_MU1>=0x1.000008bcadcbp-2
+ALL_C99_CERTIFICATES_PASSED

@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SOURCE_SHA256:
+e97e10304180711fdb66a98c5bc37da24bcac1d3cad91ff33a280f3635c2e60a  SkyrmionStability.lean
+6f8bbe030ef22f3dceb5072449f9e45fae8c342c983a9971777f19a1c79578ac  lakefile.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+lake build: Build completed successfully (6372 jobs).
+lake env leanchecker SkyrmionStability: PASS (exit code 0)
+Theorem count: 18 (zero sorry, zero custom axioms)
+
+Axiom audit (#print axioms):
+'SkyrmionStability.toroidal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.toroidal_kernel_ge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.toroidal_kernel_k1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.beta_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.alpha_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k2_det_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k2_matrix_pos_def_all_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k2_completion_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k2_M_L_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k0_dilation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k0_jacobi_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k0_core_J_over_T_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k1_translation_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k1_riccati_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.k1_hardy_bound_and_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.massive_g0_riccati_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.massive_tail_corridor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyrmionStability.full_nonradial_stability_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]

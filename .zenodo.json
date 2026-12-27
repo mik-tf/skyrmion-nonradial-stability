@@ -1,0 +1,42 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Full Nonradial Linear Stability of the B=1 Skyrmion Hedgehog at Physical and Zero Pion Mass",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>We give a computer-assisted proof of full nonradial linear (energetic) stability for the B=1 SU(2) Skyrmion hedgehog at both the conventional rounded physical pion mass calibration m = 0.526 = 263/500 and the massless limit m = 0. For both parameter values, we certify the existence of a smooth profile inside nested exact dyadic shooting brackets with exact Yukawa or dipole decay, and prove that the extended second variation of the Skyrme energy on the ambient tangent Sobolev space is nonnegative with kernel equal to the exact 6-dimensional space spanned by the three spatial translations and three relative rotations/isorotations. In the translation sector K = 1, factoring out the translation zero modes yields a reduced scalar Hardy lower bound with certified global margin at least 3.500000 (Arb) / 3.400012 (C99) for m = 0.526 and at least 0.269813 (Arb) / 0.250000 (C99) for m = 0 (against a sharp exterior asymptotic limit of 1/3). Both 400-bit Arb ball arithmetic (propagating the inner bracket and cross-checking both endpoint pairs) and standalone zero-libm C99 binary64 directed-rounding interval arithmetic (covering the enclosing outer bracket by slices, with -O0 and -O2 disassembly/linkage audited and UBSan byte-identical with empty stderr) independently certify stability on the inner bracket, supplemented by two unsabotaged C99 positive controls, a 27-mode sabotage test suite, SymPy reductions from the 3D energy, and 18 Lean 4.36.0 pointwise algebraic theorems starting from the sector expressions.</p>",
+  "keywords": [
+    "Skyrme model",
+    "Skyrmion hedgehog",
+    "nonradial linear stability",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/skyrmion-nonradial-stability",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1093/imrn/rnw114",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/S0308210500029085",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

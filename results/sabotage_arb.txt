@@ -1,0 +1,17 @@
+=== ARB SABOTAGE SUITE ===
+PASS_REJECT [Arb massive  bad_bracket             ] rc=10 (expected 10) | CERT_FAIL[10]: shooting bracket failed (same side: S_direct_at_6.5, S_direct_at_6.5)
+PASS_REJECT [Arb massive  tail_corridor_too_small ] rc=11 (expected 11) | CERT_FAIL[11]: Massive tail top exit failed at sub 0: [+/- 1.40e-9]
+PASS_REJECT [Arb massive  k0_shift                ] rc=12 (expected 12) | CERT_FAIL[12]: Origin K=0 failed at 0: [-47.4 +/- 0.0382]
+PASS_REJECT [Arb massive  k1_discontinuous        ] rc=13 (expected 13) | CERT_FAIL[13]: witness continuity right endpoint mismatch at piece 0
+PASS_REJECT [Arb massive  k1_bad_z                ] rc=14 (expected 14) | CERT_FAIL[14]: Core K=1 failed at [0.8338 +/- 6.24e-5]: E1=[+/- 9.94e-3]
+PASS_REJECT [Arb massive  k2_L3                   ] rc=15 (expected 15) | CERT_FAIL[15]: Origin K>=2 failed at 0: A6=[4e+1 +/- 3.08], B6=[3.2e+1 +/- 0.347], det6=[+/- 58.9], qp6=[2e+2 +/- 50.2]
+PASS_REJECT [Arb massive  k0_jet_counterexample   ] rc=12 (expected 12) | CERT_FAIL[12]: Core K=0 failed on ODE jet counterexample (true J/T = [-0.2096060252295909784248211383529078898093508460346020935193565981731100563626667902704872891908285855854204713846890101 +/- 2.09e-119])
+PASS_REJECT [Arb massless bad_bracket             ] rc=10 (expected 10) | CERT_FAIL[10]: shooting bracket failed (same side: S_direct_at_19.5, S_direct_at_19.5)
+PASS_REJECT [Arb massless tail_corridor_too_small ] rc=11 (expected 11) | CERT_FAIL[11]: Massless tail top exit failed: [+/- 2.01e-5]
+PASS_REJECT [Arb massless k0_shift                ] rc=12 (expected 12) | CERT_FAIL[12]: Origin K=0 failed at 0: [-48.2 +/- 0.0238]
+PASS_REJECT [Arb massless k1_discontinuous        ] rc=13 (expected 13) | CERT_FAIL[13]: witness continuity right endpoint mismatch at piece 0
+PASS_REJECT [Arb massless k1_bad_z                ] rc=14 (expected 14) | CERT_FAIL[14]: Core K=1 failed at [0.9639 +/- 3.29e-5]: E1=[+/- 6.93e-3]
+PASS_REJECT [Arb massless k2_L3                   ] rc=15 (expected 15) | CERT_FAIL[15]: Origin K>=2 failed at 0: A6=[3.1e+1 +/- 0.637], B6=[2.6e+1 +/- 0.355], det6=[+/- 40.9], qp6=[1e+2 +/- 22.7]
+PASS_REJECT [Arb opt-O    python_O_forbidden      ] rc=17 (expected 17) | CERT_FAIL[17]: optimized execution (-O/-OO) is forbidden
+
+SABOTAGE_SUMMARY: 27/27 sabotages rejected with exact code & diagnostic (failures=0)

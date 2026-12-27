@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build_c99/
+build_arb/
+lean/.lake/
+*.aux
+*.log
+*.out
+*.toc

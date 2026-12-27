@@ -1,0 +1,4 @@
+C99 replay parity summary (full archived record in results/c99_replay_record.txt):
+FMA=0 hwsqrt=0 x87=0 libm=0
+MXCSR_OK: 0x5f80 (FTZ=0, DAZ=0, RC=2)
+PARITY_OK: -O0 == -O2 == UBSan byte-identical, SHA-256 ae8195e29b0432c2c8ca5fcbd6e6fd0222ce31879148ad84cc4e3f438a6bcb4e

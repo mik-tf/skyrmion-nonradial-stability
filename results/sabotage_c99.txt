@@ -1,0 +1,20 @@
+=== UNSABOTAGED POSITIVE CONTROLS (C99) ===
+PASS_CONTROL [C99 massive  unsabotaged_control     ] rc=0 (expected 0) | ALL_C99_CERTIFICATES_PASSED
+PASS_CONTROL [C99 massless unsabotaged_control     ] rc=0 (expected 0) | ALL_C99_CERTIFICATES_PASSED
+
+=== C99 SABOTAGE SUITE ===
+PASS_REJECT [C99 massive  bad_bracket             ] rc=10 (expected 10) | CERT_FAIL[10]: shooting bracket failed
+PASS_REJECT [C99 massive  tail_corridor_too_small ] rc=11 (expected 11) | CERT_FAIL[11]: massive tail top_exit <= 0
+PASS_REJECT [C99 massive  k0_shift                ] rc=12 (expected 12) | CERT_FAIL[12]: origin K=0 failed
+PASS_REJECT [C99 massive  k1_discontinuous        ] rc=13 (expected 13) | CERT_FAIL[13]: witness cubic continuity check failed
+PASS_REJECT [C99 massive  k1_bad_z                ] rc=14 (expected 14) | CERT_FAIL[14]: core K=1 failed
+PASS_REJECT [C99 massive  k2_L3                   ] rc=15 (expected 15) | CERT_FAIL[15]: origin K>=2 failed
+PASS_REJECT [C99 massive  k0_jet_counterexample   ] rc=12 (expected 12) | CERT_FAIL[12]: core K=0 failed on ODE jet counterexample (true J/T < 0)
+PASS_REJECT [C99 massless bad_bracket             ] rc=10 (expected 10) | CERT_FAIL[10]: shooting bracket failed
+PASS_REJECT [C99 massless tail_corridor_too_small ] rc=11 (expected 11) | CERT_FAIL[11]: massless tail top_exit <= 0
+PASS_REJECT [C99 massless k0_shift                ] rc=12 (expected 12) | CERT_FAIL[12]: origin K=0 failed
+PASS_REJECT [C99 massless k1_discontinuous        ] rc=13 (expected 13) | CERT_FAIL[13]: witness cubic continuity check failed
+PASS_REJECT [C99 massless k1_bad_z                ] rc=14 (expected 14) | CERT_FAIL[14]: core K=1 failed
+PASS_REJECT [C99 massless k2_L3                   ] rc=15 (expected 15) | CERT_FAIL[15]: origin K>=2 failed
+
+SABOTAGE_SUMMARY: 13/13 sabotages rejected with exact code & diagnostic (failures=0)
